@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+coverage
+supabase/.temp
+supabase/.branches
+# Nunca versionar datos reales de participantes ni exportaciones
+exports/
+*.xlsx
+participantes*.csv
+!public/plantilla_participantes.csv

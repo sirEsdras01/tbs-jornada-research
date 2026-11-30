@@ -1,0 +1,9 @@
+# Configuración mínima para la CLI de Supabase (despliegue de funciones).
+# Ambas funciones validan la autorización por sí mismas (código temporal o JWT de admin),
+# por eso la pasarela no exige JWT: así funcionan también con las nuevas claves
+# publicables (sb_publishable_...), que no son JWT.
+[functions.participant-portal]
+verify_jwt = false
+
+[functions.staff-admin]
+verify_jwt = false
